@@ -1,7 +1,7 @@
 [Desktop Entry]
 Categories=AudioVideo;Video;Player;
 Comment=Watch IPTV channels with mpv
-Exec=python '/home/sv/.local/bin/ip-tv-player.py'
+Exec=python '$HOME/.local/bin/ip-tv-player.py'
 Icon=ip-tv-player
 Name=IP-TV Player
 NoDisplay=false
