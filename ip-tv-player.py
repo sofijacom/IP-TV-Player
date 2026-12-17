@@ -5,7 +5,7 @@ Website: https://github.com/iptv-org
 
 Dependencies Arch: python, pyside6, mpv
 Dependencies Void: mpv, python3, python3-pyside6, python3-pyside6-gui, python3-pyside6-widgets, python3-pyside6-svg
-Dependencies Ubuntu/Debian linux: mpv, python3, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtsvg
+Dependencies Ubuntu/Debian 13 (Trixie) linux: mpv, python3, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtsvg
 """
 import os
 if os.environ.get('TERMV_NO_XCB') != '1':
